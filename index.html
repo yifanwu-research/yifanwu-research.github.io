@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yifan Wu</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+/* VOICE academic, quiet, minimal
+   IDEA a well-set printed CV: one column of type, fine rules, generous margins
+   PICTURE the typography itself: a large name and a ruled index of sections
+   COLOUR white and black only, one grey for secondary text; inverted at night
+   TYPE Hanken Grotesk throughout, weight contrast instead of colour
+   LAYOUT section label in a narrow left column, content right; phone stacks */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e0e0e);--ink:light-dark(#111111,#f1f1f1);--soft:light-dark(#666666,#9a9a9a);--line:light-dark(#e6e6e6,#262626)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;text-decoration-color:var(--soft)}
+a:hover{text-decoration-color:var(--ink)}
+a:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+h1,h2,h3{font-weight:500;margin:0;letter-spacing:-.02em}
+.wrap{max-width:1040px;margin:0 auto;padding-inline:max(5vw,16px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:24px;min-height:60px}
+.mark{font-weight:600;text-decoration:none;margin-right:auto;white-space:nowrap}
+.links{display:flex;gap:22px;overflow-x:auto}
+.links a{color:var(--soft);text-decoration:none;font-size:15px;padding:10px 0;white-space:nowrap}
+.links a:hover{color:var(--ink)}
+@media(max-width:760px){nav .wrap{flex-wrap:wrap;gap:0}.links{width:100%;padding-bottom:6px}}
+</style>
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="mark" href="#top">Yifan Wu</a>
+    <div class="links">
+      <a href="#research">Research</a>
+      <a href="#education">Education</a>
+      <a href="#publications">Publications</a>
+      <a href="#presentations">Presentations</a>
+      <a href="#teaching">Teaching</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<style>
+.hero{padding-block:clamp(56px,10vw,120px) clamp(40px,6vw,72px)}
+.hero h1{font-size:clamp(52px,9vw,104px);line-height:1;font-weight:500;letter-spacing:-.04em}
+.role{font-size:clamp(18px,2vw,21px);margin:20px 0 0;color:var(--soft)}
+.bio{max-width:62ch;margin:28px 0 0;font-size:18px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border:1px solid var(--ink);font-size:15px;font-weight:500;text-decoration:none;white-space:nowrap}
+.btn.solid{background:var(--ink);color:var(--bg)}
+.btn:hover{opacity:.8}
+</style>
+<header class="wrap hero" id="top">
+  <h1>Yifan Wu</h1>
+  <p class="role">Ph.D. candidate, Communication and Information Sciences, The University of Alabama</p>
+  <p class="bio">I study how sport is mediated and how audiences respond to it, with a focus on how disability and gender are represented in Paralympic and sports media and what that coverage does to attitudes and stigma. My work combines experiments, surveys and content analysis with psychophysiological measures such as eye tracking and skin conductance.</p>
+  <div class="btns">
+    <a class="btn solid" href="mailto:ywu112@crimson.ua.edu">Email</a>
+    <a class="btn" href="https://scholar.google.com/citations?user=nW9F4F0AAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>
+  </div>
+</header>
+
+<style>
+.sec{display:grid;grid-template-columns:200px minmax(0,1fr);gap:24px 48px;padding-block:clamp(40px,6vw,64px);border-top:1px solid var(--ink)}
+.sec>h2{font-size:22px;line-height:1.3}
+.sub{font-size:15px;color:var(--soft);font-weight:500;margin:0 0 4px}
+.sub+ul,.sub+div{margin-bottom:36px}
+.list{list-style:none;margin:0;padding:0}
+.list li{padding:18px 0;border-bottom:1px solid var(--line)}
+.list li:first-child{padding-top:4px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 24px}
+.t{font-weight:500;line-height:1.4}
+.d{color:var(--soft);font-size:15px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.au,.m{color:var(--soft);font-size:15.5px;margin-top:4px}
+.au u{text-decoration:none;color:var(--ink);font-weight:600}
+.ve{font-style:italic}
+.note{font-size:14px;border:1px solid var(--ink);padding:1px 8px;margin-left:6px;white-space:nowrap;font-style:normal;color:var(--ink)}
+.doi{font-size:15px;overflow-wrap:anywhere}
+.areas{list-style:none;margin:0;padding:0;counter-reset:a}
+.areas li{padding:14px 0;border-bottom:1px solid var(--line)}
+.areas li:first-child{padding-top:0}
+.areas strong{font-weight:500;display:block}
+.areas span{color:var(--soft);font-size:15.5px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0 0 28px;padding:0}
+.tags li{border:1px solid var(--line);padding:4px 12px;font-size:15px}
+@media(max-width:760px){.sec{grid-template-columns:1fr}.row{grid-template-columns:1fr}.d{order:-1}}
+</style>
+<main class="wrap">
+
+  <section class="sec" id="research">
+    <h2>Research</h2>
+    <div>
+      <ul class="areas">
+        <li><strong>Disability representation and intergroup communication</strong><span>Paralympic coverage, athlete self-presentation on social media, gender and disability</span></li>
+        <li><strong>Media effects and media psychology</strong><span>How exposure to Paralympic and sports media shifts attitudes and stigma toward people with disabilities</span></li>
+        <li><strong>Psychophysiological approaches to media research</strong><span>Eye tracking, galvanic skin response and facial expression analysis of audience responses</span></li>
+        <li><strong>Sports communication and audience behavior</strong><span>Media use around mega-events, fandom, sports betting advertising</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="sec" id="education">
+    <h2>Education</h2>
+    <ul class="list" id="edu"></ul>
+  </section>
+
+  <section class="sec" id="publications">
+    <h2>Publications</h2>
+    <div>
+      <p class="sub">Peer-reviewed journal articles</p>
+      <ul class="list" id="journal"></ul>
+      <p class="sub">Book chapter</p>
+      <ul class="list" id="chapter"></ul>
+      <p class="sub">Under review</p>
+      <ul class="list" id="review"></ul>
+    </div>
+  </section>
+
+  <section class="sec" id="presentations">
+    <h2>Conference presentations</h2>
+    <ul class="list" id="talks"></ul>
+  </section>
+
+  <section class="sec" id="teaching">
+    <h2>Teaching</h2>
+    <div>
+      <p class="sub">Instructor of record</p>
+      <div id="teach"></div>
+      <p class="sub">Teaching assistant</p>
+      <div id="ta"></div>
+      <p class="sub">Invited guest lectures</p>
+      <div id="guest"></div>
+    </div>
+  </section>
+
+  <section class="sec" id="honors">
+    <h2>Honors &amp; service</h2>
+    <div>
+      <p class="sub">Awards and honors</p>
+      <ul class="list" id="awards"></ul>
+      <p class="sub">Academic service</p>
+      <ul class="list" id="serv"></ul>
+    </div>
+  </section>
+
+  <section class="sec" id="methods">
+    <h2>Methods &amp; tools</h2>
+    <div>
+      <ul class="tags">
+        <li>Experiments</li><li>Surveys</li><li>Quantitative content analysis</li><li>Qualitative content analysis</li><li>Discourse analysis</li><li>Eye tracking</li><li>Galvanic skin response</li><li>Facial expression analysis</li>
+      </ul>
+      <ul class="tags" style="margin:0"><li>SPSS</li><li>R</li><li>NVivo</li><li>Qualtrics</li></ul>
+    </div>
+  </section>
+
+  <section class="sec" id="contact">
+    <h2>Contact</h2>
+    <div>
+      <p style="margin:0 0 6px"><a href="mailto:ywu112@crimson.ua.edu">ywu112@crimson.ua.edu</a></p>
+      <p style="margin:0 0 18px"><a href="https://scholar.google.com/citations?user=nW9F4F0AAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a></p>
+      <p class="m" style="margin:0">College of Communication &amp; Information Sciences<br>The University of Alabama<br>Tuscaloosa, AL 35405, USA</p>
+    </div>
+  </section>
+</main>
+
+<style>
+footer{border-top:1px solid var(--line);padding-block:24px;color:var(--soft);font-size:14px}
+</style>
+<footer><div class="wrap">© 2026 Yifan Wu · Updated November 2026</div></footer>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const me=a=>esc(a).replace('Wu, Y.','<u>Wu, Y.</u>');
+const set=(id,html)=>{document.getElementById(id).innerHTML=html};
+const journal=[
+ {y:'In press',t:'Sports media uses and gratifications across national contexts: Olympic media consumption during the Paris 2024 Olympic Games in Saudi Arabia and the United States',a:'Wu, Y., Ding, B., Barnawi, M., Billings, A. C., & Brown, K. A.',v:'Journal of Sports Media',n:'AEJMC first-place paper'},
+ {y:'2026',t:'“Please gamble responsibly”: Sports betting advertisement strategies during men’s and women’s professional basketball broadcasts',a:'Bell, T. R., Wu, Y., Petrotta, B. A., & Billings, A. C.',v:'Journal of Broadcasting & Electronic Media',d:'10.1080/08838151.2026.2752935'},
+ {y:'2026',t:'Changing perceptions through Paralympic media: Repeated exposure effects on attitudes and stigma toward people with physical disabilities',a:'Wu, Y., Billings, A. C., & Park, B.',v:'Journal of Broadcasting & Electronic Media',d:'10.1080/08838151.2026.2704652'},
+ {y:'2026',t:'Olympic social presence in Saudi Arabia: Media and social TV usage in Middle Eastern sport media',a:'Ding, B., Barnawi, M., Wu, Y., Billings, A. C., & Brown, K. A.',v:'Journal of Broadcasting & Electronic Media, 70(3), 398–418',d:'10.1080/08838151.2026.2673041'},
+ {y:'2026',t:'Role models or inferior participants? Chinese news portrayals of gender and disability in the 2022 Winter Paralympic Games',a:'Wu, Y.',v:'Communication & Sport, 14(2), 492–514',d:'10.1177/21674795241295293'}
+];
+const chapter=[{y:'2026',t:'Defining trans “threats” in sports: How media coverage of trans athlete swimmer Lia Thomas became a conduit for trans rights discussions',a:'Billings, A. C., & Wu, Y.',v:'In H. L. Hundley (Ed.), College athletes, media, and intersectionality: Examining contemporary issues (pp. 23–48). Palgrave Macmillan',d:'10.1007/978-3-032-18411-5'}];
+const review=[{y:'With editor',t:'Close encounters from afar: Socialization pathways to NFL fandom in Mexico',a:'Yu, Q., Wu, Y., Anderson, L., & Billings, A. C.'}];
+const pub=p=>`<li><div class="row"><span class="t">${esc(p.t)}</span><span class="d">${esc(p.y)}</span></div><div class="au">${me(p.a)}${p.v?` <span class="ve">${esc(p.v)}</span>`:''}${p.n?`<span class="note">${esc(p.n)}</span>`:''}</div>${p.d?`<a class="doi" href="https://doi.org/${esc(p.d)}" target="_blank" rel="noopener">doi.org/${esc(p.d)}</a>`:''}</li>`;
+set('journal',journal.map(pub).join(''));
+set('chapter',chapter.map(pub).join(''));
+set('review',review.map(pub).join(''));
+
+const AE='AEJMC Annual Conference, New Orleans, LA';
+const talks=[
+ {w:'Aug 2026',ty:'Poster',t:'Negotiating conditional visibility: Women Paralympians’ self-presentation on TikTok',a:'Wu, Y.',p:AE},
+ {w:'Aug 2026',ty:'Paper',t:'Sports media uses and gratifications across national contexts: Olympic media consumption during the Paris 2024 Olympic Games in Saudi Arabia and the United States',a:'Wu, Y., Ding, B., Barnawi, M., Billings, A. C., & Brown, K. A.',p:AE},
+ {w:'Aug 2026',ty:'Paper',t:'Changing perceptions through Paralympic media: Repeated exposure effects on attitudes and stigma toward people with physical disabilities',a:'Wu, Y., Billings, A. C., & Park, B.',p:AE},
+ {w:'Aug 2026',ty:'Poster',t:'“Please gamble responsibly”: Sports betting advertisement strategies during men’s and women’s professional basketball broadcasts',a:'Bell, T. R., Wu, Y., Petrotta, B. A., & Billings, A. C.',p:AE},
+ {w:'May 2026',ty:'Presentation',t:'When sports betting addiction takes hold: Creation and validation of the sports betting addiction index',a:'Brown, K. A., Billings, A. C., & Wu, Y.',p:'International Conference on Sports Betting and Risk Taking, Las Vegas, NV'},
+ {w:'Aug 2025',ty:'Paper',t:'Olympic social presence in Saudi Arabia: Media and social TV usage in Middle Eastern sport media',a:'Ding, B., Barnawi, M., Wu, Y., Billings, A. C., & Brown, K. A.',p:'AEJMC Annual Conference, San Francisco, CA'},
+ {w:'Jun 2025',ty:'Paper',t:'Defining trans “threats” in sports: How media coverage of trans athlete swimmer Lia Thomas became a conduit for trans rights discussions',a:'Billings, A. C., & Wu, Y.',p:'ICA Annual Conference, Denver, CO'}
+];
+set('talks',talks.map(k=>`<li><div class="row"><span class="t">${esc(k.t)}</span><span class="d">${esc(k.w)}</span></div><div class="au">${me(k.a)} ${esc(k.ty)}, ${esc(k.p)}</div></li>`).join(''));
+
+const item=i=>`<li><div class="row"><span class="t">${esc(i.h)}</span><span class="d">${esc(i.d)}</span></div><div class="m">${esc(i.s)}</div>${i.p?`<div class="m">${esc(i.p)}</div>`:''}</li>`;
+const ul=a=>`<ul class="list">${a.map(item).join('')}</ul>`;
+set('teach',ul([
+ {h:'Sports & Social Media',s:'Undergraduate, online · The University of Alabama',d:'Fall 2026',p:'Sole instructor. Revised the syllabus and assessments; redesigned experiential assignments on social media content production, crisis communication simulations and organizational branding.'}
+]));
+set('ta',ul([
+ {h:'Lab Instructor, Intro to Consumer and Media Research Resources',s:'Undergraduate · The University of Alabama',d:'Fall 2025',p:'Led a weekly lab session explaining assignments and course requirements, and gave students individual guidance.'}
+]));
+set('guest',ul([
+ {h:'Gender, Disability, and Representation in Sports Media',s:'Introduction to Women’s Studies · The University of Alabama',d:'Oct 2026'},
+ {h:'U.S. doctoral training and research in sports communication',s:'Academic Writing for Communication Research (doctoral) · University of Macau',d:'Nov 2025'}
+]));
+set('edu',[
+ {h:'Ph.D., Communication and Information Sciences',s:'The University of Alabama',d:'2024 – 2028 (expected)',p:'Dissertation (working title): Beyond the playing field: Athlete self-presentation on social media and audience perceptions of disability. Committee: Andrew Billings (Chair), Kenon Brown, James Cochran, Sean Sadri.'},
+ {h:'M.Sc., Politics and Communication (Merit)',s:'The London School of Economics and Political Science',d:'2022 – 2023',p:'Thesis on Chinese news portrayals of gender and disability at the 2022 Winter Paralympic Games. Advisor: Lilie Chouliaraki.'},
+ {h:'B.Soc.Sc., Government and Public Administration',s:'University of Macau · Specialization in International and Public Affairs',d:'2018 – 2022'}
+].map(item).join(''));
+set('awards',[
+ {h:'First Place, Faculty Research Paper Competition',s:'Sports Communication Interest Group, AEJMC',d:'2026'},
+ {h:'Henry Fok Foundation Scholarship',s:'University of Macau',d:'2020 – 2021'},
+ {h:'Dean’s Honor List, seven semesters',s:'Faculty of Social Sciences, University of Macau',d:'2018 – 2022'}
+].map(item).join(''));
+set('serv',[
+ {h:'Production Assistant, Communication & Sport',s:'Proofreading and editing proofs of accepted manuscripts and issues',d:'2025 – 2026'},
+ {h:'Reviewer',s:'Communication & Sport · ICA · AEJMC',d:'Ongoing'}
+].map(item).join(''));
+}
+</script>
+</body>
+</html>
