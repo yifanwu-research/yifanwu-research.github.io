@@ -61,8 +61,13 @@ nav .wrap{display:flex;align-items:center;gap:24px;min-height:60px}
 .btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border:1px solid var(--ink);font-size:15px;font-weight:500;text-decoration:none;white-space:nowrap}
 .btn.solid{background:var(--ink);color:var(--bg)}
 .btn:hover{opacity:.8}
+.hgrid{display:grid;grid-template-columns:minmax(0,1fr) clamp(200px,24vw,280px);gap:clamp(28px,5vw,64px);align-items:start}
+.photo{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;background:var(--line)}
+@media(max-width:700px){.hgrid{grid-template-columns:1fr}.photo{order:-1;width:min(200px,55vw)}}
 </style>
 <header class="wrap hero" id="top">
+ <div class="hgrid">
+ <div>
   <h1>Yifan Wu</h1>
   <p class="role">Ph.D. candidate, Communication and Information Sciences, The University of Alabama</p>
   <p class="bio">I study how sport is mediated and how audiences respond to it, with a focus on how disability and gender are represented in Paralympic and sports media and what that coverage does to attitudes and stigma. My work combines experiments, surveys and content analysis with psychophysiological measures such as eye tracking and skin conductance.</p>
@@ -70,6 +75,9 @@ nav .wrap{display:flex;align-items:center;gap:24px;min-height:60px}
     <a class="btn solid" href="mailto:ywu112@crimson.ua.edu">Email</a>
     <a class="btn" href="https://scholar.google.com/citations?user=nW9F4F0AAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>
   </div>
+ </div>
+ <img class="photo" src="photo.jpg" alt="Portrait of Yifan Wu" width="640" height="800">
+ </div>
 </header>
 
 <style>
